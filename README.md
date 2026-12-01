@@ -1,24 +1,23 @@
-# pinterest-inspo
-connection learning
+# InspoStudio
 
+A personal learning project exploring third-party API integration, OAuth authentication and responsive image galleries.
 
-Create a standalone personal learning project website called InspoStudio.
+## Objectives
 
-The purpose of this project is to learn Pinterest, Instagram and Unsplash API integration, OAuth authentication and responsive image gallery development.
+- Learn Pinterest API integration.
+- Explore Instagram API integration.
+- Implement Unsplash image search.
+- Understand secure API credential management.
+- Develop responsive horizontal image carousels.
 
-Create two files:
+## Technologies
 
-1. index.html — A professional, minimal landing page explaining the project, its educational purpose, technologies and intended API integrations.
-2. privacy.html — An accurate privacy policy explaining personal-use scope, data accessed, credential security, data storage and retention, third-party services, deletion, revocation of API access and developer contact details.
+React, TypeScript, Python, Flask, REST APIs and OAuth 2.0.
 
-Clearly distinguish implemented features from planned features. Do not make privacy claims that are not supported by the actual implementation.
+## Project Status
 
-Use a clean, responsive design with consistent typography, subtle colors and good spacing.
+Personal educational proof of concept. API integrations are subject to provider approval and availability.
 
-Include navigation between the homepage and privacy policy.
+## Usage
 
-The website must be compatible with free GitHub Pages hosting, without requiring a backend or additional dependencies.
-
-Do not mention my employer or use company information, proprietary code, credentials or assets.
-
-Create this as a completely separate personal project and provide instructions for publishing it through GitHub Pages.
+This project is intended for personal learning and non-commercial experimentation.
